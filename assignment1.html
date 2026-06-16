@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Questions</title>
+</head>
+<body>
+
+    <h2>Question 1: Link to Open Website in Other Tab</h2>
+    <a href="https://www.google.com" target="_blank">
+        Open Google in New Tab
+    </a>
+
+    <hr>
+
+    <h2>Question 2: Link to Open Website in Same Tab</h2>
+    <a href="https://www.google.com" target="_self">
+        Open Google in Same Tab
+    </a>
+
+    <hr>
+
+    <h2>Question 3: Image From Browser</h2>
+    <img src="https://picsum.photos/300/200" alt="Sample Image">
+
+    <h2>List</h2>
+
+    <a href="#" onclick="showList()">Click Here...</a>
+
+    <div id="listSection" style="display:none;">
+
+        <hr>
+
+        <h2>Ordered List</h2>
+
+        <h3>Numeric</h3>
+        <ol>
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ol>
+
+        <h3>Uppercase Letters</h3>
+        <ol type="A">
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ol>
+
+        <h3>Lowercase Letters</h3>
+        <ol type="a">
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ol>
+
+        <h3>Lowercase Roman Numbers</h3>
+        <ol type="i">
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ol>
+
+        <h2>Unordered List</h2>
+
+        <h3>Default</h3>
+        <ul>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <h3>None</h3>
+        <ul style="list-style-type:none;">
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <h3>Circle</h3>
+        <ul style="list-style-type:circle;">
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <h3>Disc</h3>
+        <ul style="list-style-type:disc;">
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <h3>Square</h3>
+        <ul style="list-style-type:square;">
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <h2>Mix</h2>
+        <ul>
+            <li>Mobile Development</li>
+            <li>
+                Web Development
+                <ol type="i">
+                    <li>React</li>
+                    <li>Angular</li>
+                </ol>
+            </li>
+            <li>Cloud Service</li>
+        </ul>
+
+    </div>
+
+    <script>
+        function showList() {
+            document.getElementById("listSection").style.display = "block";
+        }
+    </script>
+
+
+</body>
+</html>
